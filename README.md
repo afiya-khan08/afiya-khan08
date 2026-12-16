@@ -1,14 +1,50 @@
-# 💫 About Me:
-👩‍💻 Hi, I'm Afiya Khan — a CS undergrad at CMR University building clean web apps, voice interfaces, and UI designs<br>
-🔭 I'm currently working on full-stack web apps with Firebase, voice interfaces, and functional 3D prints<br>
-🤝 I'm looking for help with scalable backend architecture and advanced 3D CAD modeling<br>
-🌱 I'm currently learning Data Structures, Algorithms, and Object-Oriented Design<br>
-⚡ Fun fact: My code compiles on the first try about as often as my 3D printer bed stays level—pure luck and stubbornness
+# About Me
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/afiya-khan08) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/afiya_khan_08) [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/afiya_khan_08) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/afiyakhanak08) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://www.leetcode.com/afiya_khan08) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:afiyakhanak08@gmail.com)
+* A Second-year Computer Science undergraduate at CMR University building applications, voice interfaces, and UI designs.
+* Currently working on Firebase-backed projects, browser voice features, and functional 3D prints.
+* Looking to collaborate on scalable backend architecture and practical 3D CAD modeling.
+* Learning Data Structures, Algorithms, Object-Oriented Design, and MySQL.
 
-# 💻 Tech Stack:
-[![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)](https://www.cprogramming.com/) [![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/) [![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/) [![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://www.python.org/) [![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)](https://react.dev/) [![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/) [![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/) [![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/) [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/) [![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/) [![OpenCV](https://img.shields.io/badge/opencv-white?style=flat-square&logo=opencv&logoColor=black)](https://opencv.org/) [![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/) [![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black)](https://matplotlib.org/) [![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/) [![Creality](https://img.shields.io/badge/Creality-00A859?style=flat-square&logo=3d&logoColor=white)](https://www.creality.com/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/) [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/afiya-khan08) [![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/) [![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue)](https://www.framer.com/) [![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white)](https://www.adobe.com/) [![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=canva&logoColor=white)](https://www.canva.com/) [![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=flat-square&logo=microsoftword&logoColor=white)](https://www.microsoft.com/microsoft-365/word) [![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+## Featured Builds
 
-<!-- Proudly created with GPRM (https://gprm.itsvg.in) -->
+| Project | Summary | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **SmartCane** | Ultrasonic obstacle-sensing cane with haptic/audio alerts and a real-time web dashboard | Arduino, Firebase | [Repo](https://github.com/afiya-khan08/SmartCane) |
+| **JeevikaSetu** | Full-stack web platform connecting users with livelihood resources and digital workflows | Firebase, Vercel | [Repo](https://github.com/afiya-khan08/JeevikaSetu) · [Live Demo](https://jeevikasetu.vercel.app) |
+| **AyurCase** | Digital Ayurvedic healthcare platform with doctor voice case-taking and role-based portals | Firebase | [Repo](https://github.com/afiya-khan08/AyurCase) |
+
+## Tech Stack
+
+### Languages & Cloud
+
+[![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white)](https://www.cprogramming.com/)
+[![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)](https://www.python.org/)
+[![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase&logoColor=white)](https://firebase.google.com/)
+[![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+
+### Data, Vision & Hardware
+
+[![OpenCV](https://img.shields.io/badge/opencv-white?style=flat-square&logo=opencv&logoColor=black)](https://opencv.org/)
+[![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=matplotlib&logoColor=black)](https://matplotlib.org/)
+[![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
+[![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/afiya-khan08)
+
+### Design & Tools
+
+[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/)
+[![Framer](https://img.shields.io/badge/Framer-black?style=flat-square&logo=framer&logoColor=blue)](https://www.framer.com/)
+[![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white)](https://www.adobe.com/)
+[![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=canva&logoColor=white)](https://www.canva.com/)
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/afiya-khan08)
+[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/afiya_khan_08)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/afiya_khan_08)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/afiyakhanak08)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://www.leetcode.com/afiya_khan08)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:afiyakhanak08@gmail.com)
