@@ -9,7 +9,7 @@
 
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **SmartCane** | Ultrasonic obstacle-sensing cane with haptic/audio alerts and a real-time web dashboard | Arduino, Firebase | [Repo](https://github.com/afiya-khan08/SmartCane) |
+| **SmartCane** | Ultrasonic obstacle-sensing cane with haptic/audio alerts and a real-time web dashboard | Arduino, Firebase | [Repo](https://github.com/afiya-khan08/SmartCane) · [Live Demo](https://smartcane-pi.vercel.app/) |
 | **JeevikaSetu** | Full-stack web platform connecting users with livelihood resources and digital workflows | Firebase, Vercel | [Repo](https://github.com/afiya-khan08/JeevikaSetu) · [Live Demo](https://jeevikasetu.vercel.app) |
 | **AyurCase** | Digital Ayurvedic healthcare platform with doctor voice case-taking and role-based portals | Firebase | [Repo](https://github.com/afiya-khan08/AyurCase) |
 
